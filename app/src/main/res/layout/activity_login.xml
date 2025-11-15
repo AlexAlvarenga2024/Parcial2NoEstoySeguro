@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@android:color/white">
+
+    <!-- EMAIL -->
+    <EditText
+        android:id="@+id/etCorreo"
+        android:hint="@string/hint_correo"
+        android:inputType="textEmailAddress"
+        android:autofillHints=""
+        android:minHeight="48dp"
+        android:layout_marginBottom="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#6A4FBF"
+        android:textColor="#000000"
+        android:textColorHint="#9B7EDC" />
+
+    <!-- PASSWORD -->
+    <EditText
+        android:id="@+id/etPassword"
+        android:hint="@string/hint_password"
+        android:inputType="textPassword"
+        android:autofillHints=""
+        android:minHeight="48dp"
+        android:layout_marginBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#6A4FBF"
+        android:textColor="#000000"
+        android:textColorHint="#9B7EDC" />
+
+    <!-- CHECKBOX -->
+    <CheckBox
+        android:id="@+id/cbRecordar"
+        android:text="@string/cb_recordar_usuario"
+        android:textColor="#6A4FBF"
+        android:layout_marginBottom="12dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- BOTON INICIAR SESION -->
+    <Button
+        android:id="@+id/btnLogin"
+        android:text="@string/btn_iniciar_sesion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6A4FBF"
+        android:layout_marginTop="8dp" />
+
+    <!-- BOTON REGISTRARME -->
+    <Button
+        android:id="@+id/btnRegistro"
+        android:text="@string/btn_registrar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6A4FBF"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>
+

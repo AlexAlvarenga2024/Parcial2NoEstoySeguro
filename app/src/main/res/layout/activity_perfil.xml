@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9F5FF"
+    tools:context=".ui.PerfilActivity">
+
+    <!-- TOOLBAR -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbarPerfil"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#6A4FBF"
+        app:title="Mi Perfil"
+        app:titleTextColor="@android:color/white"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- TITULO -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Editar nombre de usuario"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#3F1D87"
+            android:gravity="center"
+            android:layout_marginTop="40dp" />
+
+        <!-- ESPACIO PARA ESCRIBIR TEXTO -->
+        <EditText
+            android:id="@+id/etNombre"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:hint="Nuevo nombre"
+            android:inputType="textPersonName"
+            android:textColor="#000000"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:layout_marginTop="30dp"
+            android:backgroundTint="#6A4FBF"
+            android:importantForAccessibility="yes" />
+
+        <!-- BOTON GUARDAR -->
+        <Button
+            android:id="@+id/btnGuardar"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:text="Guardar cambios"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:backgroundTint="#6A4FBF"
+            android:layout_marginTop="40dp"
+            android:padding="12dp" />
+    </LinearLayout>
+</LinearLayout>

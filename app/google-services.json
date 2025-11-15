@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "511745943533",
+    "project_id": "parcialdam235",
+    "storage_bucket": "parcialdam235.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:511745943533:android:4dfe2aaae79958f75ae9e4",
+        "android_client_info": {
+          "package_name": "sv.edu.ues.dam135.parcialdam235"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVWlw3S0O4SU-T7RKdvxqG3ettlGZcMAw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

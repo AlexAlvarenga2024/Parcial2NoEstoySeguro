@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@android:color/white">
+
+    <!-- NOMBRE -->
+    <EditText
+        android:id="@+id/etNombre"
+        android:hint="@string/hint_nombre"
+        android:inputType="textPersonName"
+        android:minHeight="48dp"
+        android:layout_marginBottom="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#6A4FBF"
+        android:textColor="#000000"
+        android:textColorHint="#9B7EDC" />
+
+    <!-- EMAIL -->
+    <EditText
+        android:id="@+id/etCorreo"
+        android:hint="@string/hint_correo"
+        android:inputType="textEmailAddress"
+        android:minHeight="48dp"
+        android:layout_marginBottom="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#6A4FBF"
+        android:textColor="#000000"
+        android:textColorHint="#9B7EDC" />
+
+    <!-- CONTRASEÑA -->
+    <EditText
+        android:id="@+id/etPassword"
+        android:hint="@string/hint_password"
+        android:inputType="textPassword"
+        android:minHeight="48dp"
+        android:layout_marginBottom="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#6A4FBF"
+        android:textColor="#000000"
+        android:textColorHint="#9B7EDC" />
+
+    <!-- BOTON DE REGISTRO -->
+    <Button
+        android:id="@+id/btnRegistrar"
+        android:text="@string/btn_registrar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6A4FBF"
+        android:layout_marginTop="8dp" />
+
+    <!-- BOTON DE REGRESAR -->
+    <Button
+        android:id="@+id/btnAtras"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Atrás"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6A4FBF"
+        android:layout_marginTop="12dp"
+        android:padding="12dp" />
+
+</LinearLayout>

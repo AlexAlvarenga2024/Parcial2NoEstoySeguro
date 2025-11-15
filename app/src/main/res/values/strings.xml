@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ParcialDAM235</string>
+    <string name="hint_nombre">Nombre completo</string>
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="btn_registrar">Registrar</string>
+    <string name="btn_iniciar_sesion">Iniciar Sesion</string>
+    <string name="cb_recordar_usuario">Recordar Usuario</string>
+    <string name="menu_perfil">Perfil</string>
+</resources>
+
+

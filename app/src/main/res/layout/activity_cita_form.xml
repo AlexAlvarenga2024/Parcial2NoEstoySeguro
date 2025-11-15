@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9F5FF"
+    tools:context=".ui.CitaFormActivity">
+
+    <!-- TOOLBAR -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbarCitaForm"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#6A4FBF"
+        app:title="Agregar Cita"
+        app:titleTextColor="@android:color/white"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toBottomOf="@id/toolbarCitaForm"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="32dp"
+            android:paddingVertical="24dp"
+            android:gravity="center_horizontal">
+
+            <!-- NOMBRE PACIENTE -->
+            <EditText
+                android:id="@+id/etPaciente"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:hint="Nombre del paciente"
+                android:inputType="textPersonName"
+                android:textColor="#000000"
+                android:textColorHint="#9B7EDC"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:layout_marginBottom="20dp"
+                android:backgroundTint="#6A4FBF" />
+
+            <!-- DOCTOR -->
+            <EditText
+                android:id="@+id/etDoctor"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:hint="Doctor"
+                android:inputType="textPersonName"
+                android:textColor="#000000"
+                android:textColorHint="#9B7EDC"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:layout_marginBottom="20dp"
+                android:backgroundTint="#6A4FBF" />
+
+            <!-- FECHA -->
+            <EditText
+                android:id="@+id/etFecha"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:hint="Fecha (ej: 27/10/2025)"
+                android:inputType="date"
+                android:textColor="#000000"
+                android:textColorHint="#9B7EDC"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:layout_marginBottom="20dp"
+                android:backgroundTint="#6A4FBF" />
+
+            <!-- MOTIVO -->
+            <EditText
+                android:id="@+id/etMotivo"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:hint="Motivo de la cita"
+                android:inputType="textMultiLine"
+                android:textColor="#000000"
+                android:textColorHint="#9B7EDC"
+                android:textSize="16sp"
+                android:padding="12dp"
+                android:layout_marginBottom="30dp"
+                android:gravity="top"
+                android:backgroundTint="#6A4FBF" />
+
+            <!-- BOTON GUARDAR -->
+            <Button
+                android:id="@+id/btnGuardar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Guardar"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#6A4FBF"
+                android:layout_marginBottom="16dp"
+                android:padding="14dp" />
+
+            <!-- BOTON ELIMINAR -->
+            <Button
+                android:id="@+id/btnEliminar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Eliminar"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#B00020"
+                android:padding="14dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
